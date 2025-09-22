@@ -1,2 +1,2 @@
 # MyReport1
-blabla
+This is a first of studying Python
